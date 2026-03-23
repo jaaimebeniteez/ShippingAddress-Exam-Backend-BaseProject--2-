@@ -16,7 +16,7 @@ const ShippingAddressController = {
     // TODO
     try {
       const newShippingAddress = ShippingAddress.build(req.body)
-      newShippingAddress.userId = req.user.id  // EN EL CASO DE QUE ES EL USER QUE INICIA SESIÓN, SI FUESE UNA RUTA CON NOMBRE ES PARAMETRS
+      newShippingAddress.userId = req.user.id // EN EL CASO DE QUE ES EL USER QUE INICIA SESIÓN, SI FUESE UNA RUTA CON NOMBRE ES PARAMETRS
       const shippingAddress = await newShippingAddress.save()
       res.json(shippingAddress)
     } catch (err) {
